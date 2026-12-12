@@ -7,7 +7,7 @@ image: "/assets/kuvat/thaijoogahieronta-kollaasi.jpg"
 
 <ul>
 	<li> Tarjoan aitoa thai-joogahierontaa sekä joogan yksilöohjausta kotistudiollani Helsingin Koskelassa</li>
-	<li> Olen opintomatkalla Thaimaassa 10.12.2026-26.1.2027</li>
+	<li><b> Huom! Olen opintomatkalla Thaimaassa 10.12.2026-26.1.2027!</b></li>
 </ul>
 
 <script async src="https://static.vello.fi/embed/v1.js" data-url="liekki-wellness" data-lang="fi"></script>
